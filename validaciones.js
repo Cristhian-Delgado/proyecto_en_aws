@@ -49,7 +49,7 @@
 
   function validarPassword(v) {
     if (!v) return 'Escribe una contraseña.';
-    if (v.length < 6) return 'Debe tener al menos 8 caracteres.';
+    if (v.length < 8) return 'Debe tener al menos 8 caracteres.';
     if (!/[A-Z]/.test(v)) return 'Agrega al menos una letra mayúscula.';
     if (!/[a-z]/.test(v)) return 'Agrega al menos una letra minúscula.';
     if (!/\d/.test(v)) return 'Agrega al menos un número.';
